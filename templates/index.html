@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD Python</title>
+</head>
+<body>
+    <h4>Siswa | <a href="/buku">Buku</a></h4>
+<h2>Data Siswa</h2>
+<a href="/tambah">Tambah siswa</a>
+<table border="1">
+<tr>
+    <th>Nama</th>
+    <th>NIS</th>
+    <th>Aksi</th>
+</tr>
+{% for ssw in data %}
+<tr>
+    <td>{{ ssw[1] }}</td>
+    <td>{{ ssw[2] }}</td>
+    <td>
+        <a href="/edit/{{ ssw[0] }}">Edit</a> |
+        <a href="/hapus/{{ ssw[0] }}">Hapus</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+ 
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buku</title>
+</head>
+<body>
+    <h4><a href="/">Siswa</a> | Buku</h4>
+<h2>Data Buku</h2>
+<a href="/tambah_buku">Tambah buku</a>
+<table border="1">
+<tr>
+    <th>Judul</th>
+    <th>Jumlah</th>
+    <th>Aksi</th>
+</tr>
+{% for buku in data %}
+<tr>
+    <td>{{ buku[1] }}</td>
+    <td>{{ buku[2] }}</td>
+    <td>
+        <a href="/edit_buku/{{ buku[0] }}">Edit</a> |
+        <a href="/hapus_buku/{{ buku[0] }}">Hapus</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
